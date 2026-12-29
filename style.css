@@ -1,0 +1,35 @@
+body {
+  padding-top: 56px;
+}
+
+.carousel-item img {
+  height: 500px;
+  object-fit: cover;
+  background-color: #212529;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  background-color: #e9ecef;
+}
+
+.check-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  background-color: #198754;
+  color: #fff;
+  font-size: 0.85rem;
+  margin-left: 8px;
+}
+يُرجى استخدام الرمز البرمجي بحذر.
